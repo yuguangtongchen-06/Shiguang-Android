@@ -1,4 +1,4 @@
-# 拾光 · 校园日程
+# 仙宫万事通
 
 一款 Android 12 及以上设备可用的本地日程应用。Kotlin、Jetpack Compose、Material 3。
 
